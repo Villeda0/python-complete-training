@@ -1,0 +1,44 @@
+[project]
+name = "python-complete-training"
+version = "0.1.0"
+description = "Capacitación Pythom Complete"
+authors = [
+    {name = "Fernando Gamaliel Gutierrez Villeda"}
+]
+readme = "README.md"
+requires-python = "^3.12"
+dependencies = [
+    "pydantic (>=2.13.4,<3.0.0)",
+    "httpx (>=0.28.1,<0.29.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "black (>=26.5.1,<27.0.0)",
+    "isort (>=8.0.1,<9.0.0)",
+    "ruff (>=0.15.20,<0.16.0)",
+    "pre-commit (>=4.6.0,<5.0.0)",
+    "ypy (>=0.2,<0.3)",
+    "pytest (>=9.1.1,<10.0.0)"
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.isort]
+profile = "black"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
