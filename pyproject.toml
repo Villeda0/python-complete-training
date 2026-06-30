@@ -6,7 +6,7 @@ authors = [
     {name = "Fernando Gamaliel Gutierrez Villeda"}
 ]
 readme = "README.md"
-requires-python = "^3.12"
+requires-python = ">=3.12,<4.0"
 dependencies = [
     "pydantic (>=2.13.4,<3.0.0)",
     "httpx (>=0.28.1,<0.29.0)"
@@ -24,7 +24,8 @@ dev = [
     "ruff (>=0.15.20,<0.16.0)",
     "pre-commit (>=4.6.0,<5.0.0)",
     "ypy (>=0.2,<0.3)",
-    "pytest (>=9.1.1,<10.0.0)"
+    "pytest (>=9.1.1,<10.0.0)",
+    "mypy (>=2.1.0,<3.0.0)"
 ]
 
 [tool.black]

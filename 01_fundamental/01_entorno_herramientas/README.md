@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Configurar un proyecto Python 3.12 con ambiente virtual, Poetry, pyproject.toml, black, isort, ruff y pre-commit.
+Configurar un proyecto Python 3.12 con ambiente virtual, Poetry, pyproject.toml, black, isort, ruff, mypy, pytest y pre-commit.
 
 ## Contenidos trabajados
 
@@ -16,18 +16,26 @@ Configurar un proyecto Python 3.12 con ambiente virtual, Poetry, pyproject.toml,
 - black.
 - isort.
 - ruff.
+- mypy.
+- pytest.
 - pre-commit.
+- Git.
 
 ## Estado
 
-Completado
-## Comandos preparados
+Configuración realizada en equipo personal debido a falta de permisos de instalación en el equipo corporativo.
+
+## Comandos ejecutados
 
 ```bash
 python --version
 pip --version
 pip install poetry
-poetry new orders-training
-cd orders-training
+poetry init
+poetry config virtualenvs.in-project true
 poetry add --group dev black isort ruff pre-commit mypy pytest
+poetry add pydantic httpx
+git init
 poetry run pre-commit install
+git add .
+git commit -m "Inicializa proyecto de capacitacion Python"

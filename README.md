@@ -8,40 +8,28 @@ Durante los primeros días se presentaron bloqueos por falta de permisos para in
 
 Debido a que no se tuvo una respuesta o habilitación oportuna para continuar con la configuración del ambiente corporativo, se tomó la decisión de avanzar la capacitación desde un equipo personal, donde ya se cuenta con las herramientas necesarias para trabajar, ejecutar los laboratorios y evitar mayor pérdida de tiempo en el avance del curso.
 
-Para no detener el progreso, se comenzó con:
-
-* Revisión del temario.
-* Creación de estructura de carpetas.
-* Preparación de laboratorios base.
-* Documentación de comandos requeridos.
-* Desarrollo de ejemplos prácticos del nivel fundamental.
-* Ejecución y validación de ejercicios desde equipo personal.
-
 ## Avance actual
 
 ### Nivel Fundamental
 
-* Entorno y herramientas: En progreso.
-* Fundamentos del lenguaje: En progreso.
-* Funciones y programación pythonic: En progreso.
-* Objetos y modelos de datos: En progreso.
-* Tipado estático y calidad: Pendiente de validación final con herramientas.
-* Librería estándar y E/S: Pendiente.
-* HTTP y consumo de APIs: Pendiente.
+- Entorno y herramientas: En progreso.
+- Fundamentos del lenguaje: En progreso.
+- Funciones y programación pythonic: En progreso.
+- Objetos y modelos de datos: En progreso.
+- Tipado estático y calidad: En progreso.
 
 ## Bloqueos
 
-* Falta de permisos para instalar/configurar herramientas locales en el equipo corporativo.
-* Pendiente validación de Poetry, pre-commit, black, isort, ruff y mypy en ambiente corporativo.
+- Falta de permisos para instalar/configurar herramientas locales en el equipo corporativo.
+- Pendiente replicar configuración en equipo corporativo cuando se habiliten permisos.
 
 ## Medida tomada
 
-Para evitar retrasos adicionales, se continuará avanzando temporalmente desde un equipo personal con ambiente funcional, manteniendo la estructura, documentación y código preparados para ser replicados posteriormente en el equipo corporativo cuando se habiliten los permisos correspondientes.
+Para evitar retrasos adicionales, se continuará avanzando temporalmente desde un equipo personal con ambiente funcional, manteniendo la estructura, documentación y código preparados para ser replicados posteriormente en el equipo corporativo.
 
 ## Próximos pasos
 
-* Validar ambiente local.
-* Ejecutar herramientas de calidad.
-* Completar laboratorios de E/S, HTTP y APIs.
-* Iniciar nivel intermedio con ORM y FastAPI.
-* Replicar configuración en el equipo corporativo cuando se cuente con permisos.
+- Ejecutar herramientas de calidad.
+- Completar laboratorios del nivel fundamental.
+- Iniciar laboratorios de E/S, HTTP y APIs.
+- Iniciar nivel intermedio con ORM y FastAPI.
