@@ -1,0 +1,10 @@
+{
+  "total_orders": 6,
+  "orders_by_status": {
+    "paid": 3,
+    "pending": 2,
+    "cancelled": 1
+  },
+  "paid_orders": 3,
+  "paid_total": 2631.25
+}

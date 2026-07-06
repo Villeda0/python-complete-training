@@ -1,0 +1,7 @@
+id,customer,status,total,created_at
+1,Rodrigo,paid,1200.50,2026-06-01
+2,Ana,pending,800.00,2026-06-02
+3,Luis,paid,450.00,2026-06-03
+4,Maria,cancelled,300.00,2026-06-04
+5,Carlos,paid,980.75,2026-06-05
+6,Sofia,pending,150.00,2026-06-06

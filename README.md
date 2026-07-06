@@ -12,12 +12,13 @@ Debido a que no se tuvo una respuesta o habilitación oportuna para continuar co
 
 ### Nivel Fundamental
 
-- Entorno y herramientas: En progreso.
-- Fundamentos del lenguaje: En progreso.
-- Funciones y programación pythonic: En progreso.
-- Objetos y modelos de datos: En progreso.
-- Tipado estático y calidad: En progreso.
-
+- Entorno y herramientas: Completado.
+- Fundamentos del lenguaje: Completado.
+- Funciones y programación pythonic: Completado.
+- Objetos y modelos de datos: Completado.
+- Tipado estático y calidad: Completado.
+- Librería estándar y E/S: Completado.
+- HTTP y consumo de APIs: Completado.
 ## Bloqueos
 
 - Falta de permisos para instalar/configurar herramientas locales en el equipo corporativo.
@@ -29,7 +30,7 @@ Para evitar retrasos adicionales, se continuará avanzando temporalmente desde u
 
 ## Próximos pasos
 
-- Ejecutar herramientas de calidad.
-- Completar laboratorios del nivel fundamental.
-- Iniciar laboratorios de E/S, HTTP y APIs.
-- Iniciar nivel intermedio con ORM y FastAPI.
+- Iniciar nivel intermedio con acceso a datos y ORM.
+- Crear modelos User, Order y OrderItem con SQLAlchemy.
+- Configurar migraciones con Alembic.
+- Crear API básica con FastAPI.
