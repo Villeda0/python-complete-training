@@ -10,7 +10,13 @@ requires-python = ">=3.12,<4.0"
 dependencies = [
     "pydantic[email] (>=2.13.4,<3.0.0)",
     "httpx (>=0.28.1,<0.29.0)",
-    "sqlalchemy (>=2.0.51,<3.0.0)"
+    "sqlalchemy (>=2.0.51,<3.0.0)",
+    "fastapi (>=0.139.0,<0.140.0)",
+    "uvicorn (>=0.50.2,<0.51.0)",
+    "python-jose (>=3.5.0,<4.0.0)",
+    "passlib (>=1.7.4,<2.0.0)",
+    "python-multipart (>=0.0.32,<0.0.33)",
+    "bcrypt (==4.0.1)"
 ]
 
 
@@ -26,7 +32,8 @@ dev = [
     "pre-commit (>=4.6.0,<5.0.0)",
     "ypy (>=0.2,<0.3)",
     "pytest (>=9.1.1,<10.0.0)",
-    "mypy (>=2.1.0,<3.0.0)"
+    "mypy (>=2.1.0,<3.0.0)",
+    "httpx (>=0.28.1,<0.29.0)"
 ]
 
 [tool.black]
@@ -44,3 +51,5 @@ target-version = "py312"
 python_version = "3.12"
 strict = true
 ignore_missing_imports = true
+namespace_packages = true
+explicit_package_bases = true
