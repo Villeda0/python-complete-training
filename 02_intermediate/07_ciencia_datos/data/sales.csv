@@ -1,0 +1,9 @@
+order_id,customer,category,quantity,unit_price,status
+1,Rodrigo,technology,1,12000,paid
+2,Ana,office,3,150,paid
+3,Luis,technology,2,800,pending
+4,Maria,home,1,950,paid
+5,Carlos,office,5,120,cancelled
+6,Sofia,technology,1,15000,paid
+7,Fernando,home,2,500,paid
+8,Laura,office,10,80,pending
