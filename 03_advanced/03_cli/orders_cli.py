@@ -105,13 +105,13 @@ def main() -> None:
             print(json.dumps(orders, indent=2, ensure_ascii=False))
 
         elif args.command == "get":
-            order = get_order(args.id)
+            found_order = get_order(args.id)
 
-            if order is None:
+            if found_order is None:
                 print("Orden no encontrada")
                 return
 
-            print(json.dumps(order, indent=2, ensure_ascii=False))
+        print(json.dumps(found_order, indent=2, ensure_ascii=False))
 
     except ValueError as error:
         print(f"Error: {error}")
